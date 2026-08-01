@@ -286,12 +286,11 @@ install_debian() {
   pkg update -y
   pkg install -y proot-distro
 
-  local debian_root="$PREFIX/var/lib/proot-distro/installed-rootfs/$SAHARA_DEBIAN_ALIAS"
-  if [[ ! -d "$debian_root" ]]; then
+  if proot-distro login "$SAHARA_DEBIAN_ALIAS" -- true >/dev/null 2>&1; then
+    log "Existing Debian installation found"
+  else
     log "Installing Debian ARM64"
     proot-distro install "$SAHARA_DEBIAN_ALIAS"
-  else
-    log "Existing Debian installation found"
   fi
 
   emit_debian_setup | proot-distro login "$SAHARA_DEBIAN_ALIAS" -- bash -s
