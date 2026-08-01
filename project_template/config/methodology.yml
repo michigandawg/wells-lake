@@ -1,0 +1,23 @@
+eligibility:
+  final_inland_distance_km: 160.934
+  screening_distance_km: 165.0
+
+hypothesis_classes:
+    hypothesis_confluence: palaeoriver_confluence_or_distributary
+    hypothesis_lake: palaeolake_outlet_shoreline_or_delta_head
+    hypothesis_groundwater: aquifer_spring_wetland_or_oasis
+    hypothesis_corridor: escarpment_gap_or_resource_corridor
+
+time_slices:
+    time_slice_late_pleistocene: late_pleistocene
+    time_slice_early_holocene: early_holocene
+    time_slice_middle_holocene: middle_holocene
+    time_slice_late_holocene: late_holocene
+    time_slice_unresolved: chronology_unresolved
+
+evidence:
+  minimum_independent_evidence_groups: 3
+  require_environmental_support: true
+  require_anthropogenic_support: true
+  require_matched_control_for_top_tier: true
+  require_falsification_test_for_top_tier: true

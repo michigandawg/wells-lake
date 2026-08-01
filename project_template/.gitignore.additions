@@ -1,0 +1,15 @@
+.config/sahara_location/earthdata_token
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/
+data/interim/**/*.tif
+data/interim/**/*.tiff
+data/processed/**/*.tif
+data/processed/**/*.tiff
+*.h5
+*.nc
+*.zip
+*.tar
+*.tar.gz

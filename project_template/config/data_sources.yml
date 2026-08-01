@@ -1,0 +1,67 @@
+sources:
+  earth_engine:
+    provider: Google
+    access: separate_google_cloud_project
+    role: regional_cloud_screening
+    products: Copernicus_DEM_Sentinel_1_Sentinel_2_Landsat_ASTER_JAXA_PALSAR
+  nisar_gcov_provisional:
+    provider: NASA_ASF
+    access: earthdata_nisar_authorization_and_token
+    role: bounded_L_band_candidate_confirmation
+    collection: NISAR_L2_GCOV_PROVISIONAL_V1
+  asf_palsar:
+    provider: NASA_ASF
+    access: earthdata_datapool_authorization
+    role: scene_level_L_band_archive
+  jaxa_palsar_mosaics:
+    provider: JAXA_EORC
+    access: jaxa_terms
+    role: annual_25_metre_regional_L_band_screening
+  sentinel_1:
+    provider: ESA_Copernicus
+    access: earth_engine_or_copernicus_data_space
+    role: independent_C_band_surface_response
+  sentinel_2:
+    provider: ESA_Copernicus
+    access: earth_engine_or_copernicus_data_space
+    role: multispectral_surface_evidence
+  landsat:
+    provider: USGS_NASA
+    access: earth_engine_or_usgs
+    role: optical_and_historical_time_series
+  aster:
+    provider: NASA_METI
+    access: earth_engine_or_earthdata
+    role: spectral_and_thermal_evidence
+  copernicus_dem:
+    provider: Copernicus
+    access: earth_engine_or_copernicus_data_space
+    role: topographic_screening
+  nasa_dem_or_srtm:
+    provider: NASA_USGS
+    access: earth_engine_or_earthdata
+    role: independent_topographic_and_drainage_check
+  corona:
+    provider: USGS_EarthExplorer
+    access: separate_usgs_account
+    role: high_resolution_historical_persistence
+  hexagon:
+    provider: USGS_EarthExplorer
+    access: separate_usgs_account
+    role: high_resolution_historical_persistence
+  geology:
+    provider: national_surveys_and_peer_reviewed_maps
+    access: source_specific
+    role: substrate_resources_and_false_positive_control
+  aquifers:
+    provider: national_surveys_and_hydrogeological_studies
+    access: source_specific
+    role: groundwater_and_spring_plausibility
+  soils:
+    provider: FAO_national_surveys_and_field_studies
+    access: source_specific
+    role: cultivable_land_and_surface_response
+  dated_palaeohydrology:
+    provider: peer_reviewed_and_primary_field_studies
+    access: source_specific
+    role: chronological_separation_of_water_features
